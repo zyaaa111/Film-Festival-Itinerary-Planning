@@ -1,0 +1,27 @@
+# Local secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+
+# Generated reports and route caches may contain personal addresses or plans
+reports/
+*.cache.json
+amap_cache.json
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+*.log

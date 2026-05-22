@@ -1,0 +1,4 @@
+﻿from,to,transit_minutes,taxi_minutes,bike_minutes,walking_minutes,distance_km,bidirectional,route_detail
+上海影城SHO,上海大光明电影院,35,22,,,8.5,true,步行到交通大学站 → 地铁10号线 → 地铁2号线 → 步行到影院
+上海影城SHO,天山电影院-虹桥艺术中心旗舰店,24,15,18,,4.0,true,地铁/骑行短途，按实际地图复核
+上海大光明电影院,天山电影院-虹桥艺术中心旗舰店,42,28,,,11.0,true,公共交通约42分钟，具体线路待复核
