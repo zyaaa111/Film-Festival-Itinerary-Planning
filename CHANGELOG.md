@@ -1,20 +1,26 @@
-# Changelog
+# 更新日志
 
-All notable changes to this project will be documented in this file.
+本文件记录项目的重要变更。
 
 ## [v0.1.0] - 2026-05-22
 
-### Added
+### 新增
 
-- Parse official film festival schedule workbooks and normalize screenings.
-- Read wishlist inputs from XLSX or CSV, with priority and late-night preferences.
-- Read optional manual travel data from XLSX or CSV.
-- Support AMap geocoding and route lookup with caching and request limits.
-- Generate weekend, no-leave, leave-assisted, and conservative itinerary plans.
-- Include meal-window checks, workday evening commute checks, half-day leave checks, and unverified route warnings.
-- Generate HTML, XLSX, and missed-film CSV reports.
-- Provide Excel templates, CSV examples, `.env.example`, tests, and public project documentation.
+- 读取官方电影节排片 Excel，并标准化场次信息。
+- 支持从 XLSX 或 CSV 读取心愿片单，包括优先级、是否允许午夜/通宵场。
+- 支持从 XLSX 或 CSV 读取可选手工交通表。
+- 支持高德地理编码和路线查询，并提供缓存和新请求上限。
+- 生成仅周末、不请假、请假辅助和“不使用未核实路线”的保守方案。
+- 检查饭点、工作日晚场通勤、上午/下午请假边界、午夜/通宵风险和未核实路线。
+- 生成 HTML、XLSX 和未覆盖影片 CSV 报告。
+- 提供 Excel 模板、CSV 示例、`.env.example`、测试和公开项目文档。
 
-### Notes
+### 适用范围
 
-- Generated reports, route caches, and real `.env` files are intentionally ignored because they may contain personal planning data.
+- 本项目目前基于 `2025 年上海国际电影节官方排片表` 制作和验证。
+- 不代表可以直接兼容北京国际电影节、其它城市电影节或其它国家电影节的排片表。
+- `2026 年上海国际电影节` 官方排片表格式是否与 2025 年一致尚未验证，需要等待官方发布后对比字段、工作表结构、日期/时间格式和影院信息格式。
+
+### 隐私说明
+
+- 生成报告、路线缓存和真实 `.env` 文件会被忽略，因为它们可能包含个人地址、片单偏好和规划数据。
